@@ -1,0 +1,8 @@
+{
+  "appId": "com.nblurb.palspeek",
+  "appName": "PalsPeek",
+  "server": {
+    "url": "https://palspeek.com",
+    "cleartext": false
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PalsPeek</string>
+    <string name="title_activity_main">PalsPeek</string>
+    <string name="package_name">com.nblurb.palspeek</string>
+    <string name="custom_url_scheme">com.nblurb.palspeek</string>
+</resources>

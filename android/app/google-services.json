@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823723473644",
+    "project_id": "palspeek",
+    "storage_bucket": "palspeek.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823723473644:android:07a730d63a21050a0103c9",
+        "android_client_info": {
+          "package_name": "com.nblurb.palspeek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOrVSqV4LltseYlcSHle40Fv6HS_II0ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
